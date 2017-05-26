@@ -1,5 +1,7 @@
 # startml = start machine learning
 
+Get started on training optimization and ensembles with popular machine learning algorithms. Powered by [h2o](https://www.h2o.ai/)!
+
 **Why** startml? Anyone who really wants to build machine learning models and apply them in a valuable way to real-word problems can with the help of open source technology. 
 
 **What** startml does is speed up the learning-through-doing process for new comers.
