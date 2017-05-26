@@ -6,4 +6,4 @@
 
 **How** this happens is by providing tools for automatically building many models, helping you put some miles on your CPU doing machine learning, and hopefully, giving you a little boost to some early success, inspiring more effort towards building a valuable knowledge and skill set.
 
-![](https://github.com/andrewsommerlot/startml/blob/master/pics/startml-overview.png)
+![](https://github.com/andrewsommerlot/startml/blob/master/pics/overview.png)
