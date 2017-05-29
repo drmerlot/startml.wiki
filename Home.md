@@ -11,5 +11,3 @@ Get started on training optimization and ensembles with popular machine learning
 **It might be for you if:** You want to do machine learning, you are excited to learn new things, you are focused on the fastest path to creating value, and you are (a little) impatient.
 
 ![](https://github.com/andrewsommerlot/startml/blob/master/pics/overview.png)
-
-*startml is currently in the process of becoming an R package (maybe its not quite ready for impatient people)
